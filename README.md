@@ -5,6 +5,8 @@ Réalisé par **Nissrine Jabal**.
 
 > *De l'audit des identités à la maîtrise des accès et à la détection des menaces.*
 
+![Couverture — Projet IAM Meridian Dynamics](images/01-couverture.png)
+
 ## Contexte
 
 Meridian Dynamics est un industriel de 1 200 salariés, racheté il y a huit mois. La maison mère exige une évaluation complète des identités et des accès avant le prochain audit de conformité. Au fil de six TP, on construit l'annuaire, on l'audite, puis on ajoute la fédération, le brokering, la gestion des accès à privilèges, la gouvernance des identités et la détection des attaques.
@@ -22,7 +24,16 @@ Meridian Dynamics est un industriel de 1 200 salariés, racheté il y a huit moi
 | [`TP5/`](TP5) | Gouvernance des identités (IGA) : joiner / mover / leaver, revues d'accès | Python, CSV RH, AD |
 | [`TP6/`](TP6) | Attaques sur les identités et détection | Wazuh (règles et décodeurs), scripts d'attaque |
 | [`rapports/`](rapports) | Rapports de TP (TP2 à TP5) | PDF |
-| [`presentation/`](presentation) | Présentation finale du projet IAM | PowerPoint |
+| [`presentation/`](presentation) | Présentation finale du projet IAM | PowerPoint, PDF |
+| [`images/`](images) | Captures de la présentation | PNG |
+
+## Aperçu de la présentation
+
+| Matrice de maturité | Roadmap priorisée |
+|---|---|
+| ![Matrice de maturité : actuel → cible à 6 mois](images/04-maturite.png) | ![Roadmap priorisée par le risque métier](images/10-roadmap.png) |
+
+Présentation complète : [`presentation/Presentation_IAM_Meridian.pdf`](presentation/Presentation_IAM_Meridian.pdf) · [PPTX](presentation/Presentation_IAM_Meridian.pptx)
 
 ## Points clés par TP
 
