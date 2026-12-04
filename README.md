@@ -1,3 +1,9 @@
+> **TL;DR** — Six hands-on IAM labs on a fictitious company (Meridian Dynamics): Active Directory audit, Keycloak SSO (OIDC/SAML) and identity brokering, privileged access with OpenBao,
+> identity governance in Python, and identity-attack detection with Wazuh.
+> The final presentation (PPTX/PDF) is included; lab code and reports are being published.
+
+> 🚧 Code des TP en cours de publication.
+
 # Projet IAM — Meridian Dynamics
 
 Module **Gestion des Identités et des Accès (IAM)** — MSc 2 Management de la cybersécurité, ECE.
